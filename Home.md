@@ -49,4 +49,29 @@ func TraceCall_(trace interface{})
 func Trace_(trace interface{})
 func Warning(log string)
 ```
+## Constants
 
+```go
+const (
+		Lsilent    = 0
+		Lemergency = 1
+		Lalert     = 2
+		Lcritical  = 3
+		Lerror     = 4
+		Lwarning   = 5
+		Lnotice    = 6
+		Linfo      = 7
+		Ldebug     = 8
+		Ltrace     = 9
+)
+
+const (
+    Ldate         = log.Ldate
+    Ltime         = log.Ltime
+    Lmicroseconds = log.Lmicroseconds
+    Llongfile     = log.Llongfile
+    Lshortfile    = log.Lshortfile
+    LUTC          = log.LUTC
+    LstdFlags     = log.Ldate | log.Ltime 
+)
+```
